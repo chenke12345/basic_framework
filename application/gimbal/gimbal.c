@@ -26,7 +26,7 @@ void GimbalInit()
         },
         .controller_param_init_config = {
             .angle_PID = {
-                .Kp = 6, // 8
+                .Kp = 8, // 8
                 .Ki = 0.5,
                 .Kd = 0.5,
                 .DeadBand = 0.1,
@@ -64,7 +64,7 @@ void GimbalInit()
         },
         .controller_param_init_config = {
             .angle_PID = {
-                .Kp = 4, // 10
+                .Kp = 10, // 10
                 .Ki = 0,
                 .Kd = 0,
                 .Improve = PID_Trapezoid_Intergral | PID_Integral_Limit | PID_Derivative_On_Measurement,
